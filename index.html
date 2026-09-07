@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Osman Savaş Akademi — Coğrafya Canlı Yayın & Soru Çözüm Platformu</title>
+  <meta name="description" content="Osman Savaş ile KPSS, YKS ve ÖABT Coğrafya canlı yayınları, nokta atışı soru çözümleri, sınav şifreleri ve harita analizleri.">
+  
+  <!-- Tailwind CSS CDN & Lucide Icons -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="assets/style.css">
+  
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca',
+              900: '#312e81',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 min-h-screen flex flex-col font-sans transition-colors duration-200">
+
+  <!-- TOP ANNOUNCEMENT BANNER -->
+  <div class="bg-gradient-to-r from-red-600 via-indigo-600 to-purple-600 text-white text-xs font-semibold py-2 px-4 text-center flex items-center justify-center gap-2">
+    <span class="inline-block w-2 h-2 rounded-full bg-white animate-ping"></span>
+    <span>🔴 2026 KPSS & YKS Coğrafya Canlı Soru Çözüm Kampı Başladı! Her Akşam Canlı Yayındayız.</span>
+    <a href="#live-stream" class="underline font-bold ml-1 hover:text-amber-200">Hemen Katıl →</a>
+  </div>
+
+  <!-- NAVIGATION BAR -->
+  <header class="sticky top-0 z-40 glass-panel border-b border-slate-200/80 dark:border-slate-800/80 transition">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <!-- LOGO -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-2xl bg-gradient-to-tr from-indigo-600 to-indigo-800 flex items-center justify-center text-white shadow-lg shadow-indigo-500/30 group-hover:scale-105 transition transform">
+          <i data-lucide="compass" class="w-6 h-6"></i>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="font-extrabold text-lg tracking-tight text-slate-900 dark:text-white">OSMAN SAVAŞ</span>
+            <span class="bg-indigo-100 dark:bg-indigo-900/60 text-indigo-700 dark:text-indigo-300 text-[10px] font-bold px-2 py-0.5 rounded-md uppercase">Akademi</span>
+          </div>
+          <p class="text-[11px] text-slate-500 dark:text-slate-400 font-medium">Coğrafyada Zirve Hazırlığı</p>
+        </div>
+      </a>
+
+      <!-- NAV LINKS -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600 dark:text-slate-300">
+        <a href="#live-stream" class="hover:text-indigo-600 dark:hover:text-indigo-400 flex items-center gap-1.5 transition">
+          <span class="w-2 h-2 rounded-full bg-red-500"></span> Canlı Yayın
+        </a>
+        <a href="#videos" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition">Soru Çözümleri</a>
+        <a href="#quiz" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition">Mini Deneme</a>
+        <a href="#maps-notes" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition">Haritalar & Notlar</a>
+        <a href="#about" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition">Osman Hoca</a>
+      </nav>
+
+      <!-- ACTIONS -->
+      <div class="flex items-center gap-3">
+        <!-- Live indicator badge -->
+        <div id="header-live-badge" class="hidden items-center bg-red-50 dark:bg-red-950/50 border border-red-200 dark:border-red-900/50 px-3 py-1.5 rounded-full"></div>
+
+        <!-- Teacher Login Button -->
+        <button id="teacher-admin-btn" class="px-4 py-2 rounded-xl text-xs font-bold border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-300 transition flex items-center gap-1.5">
+          <i data-lucide="shield-check" class="w-4 h-4 text-indigo-500"></i> Hoca Paneli
+        </button>
+
+        <a href="#videos" class="px-5 py-2.5 rounded-xl text-xs font-bold bg-indigo-600 hover:bg-indigo-700 text-white shadow-lg shadow-indigo-600/30 transition flex items-center gap-1.5">
+          <i data-lucide="play" class="w-3.5 h-3.5 fill-white"></i> Dersleri Keşfet
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="relative pt-12 pb-20 overflow-hidden">
+    <div class="absolute inset-0 -z-10 bg-[radial-gradient(45rem_50rem_at_top,theme(colors.indigo.100),theme(colors.slate.50))] dark:bg-[radial-gradient(45rem_50rem_at_top,theme(colors.indigo.950),theme(colors.slate.950))] opacity-50"></div>
+    
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-50 dark:bg-indigo-950/60 border border-indigo-200 dark:border-indigo-800/80 text-xs font-semibold text-indigo-700 dark:text-indigo-300">
+            <i data-lucide="award" class="w-4 h-4 text-amber-500"></i> KPSS & YKS'de 18'de 18 Hedefleyenler İçin
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.15]">
+            Osman Savaş ile <br/>
+            <span class="gradient-text">Coğrafyada Zirveye!</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 max-w-2xl leading-relaxed">
+            Yılların seminer ve dershane tecrübesiyle hazırlanan nokta atışı soru çözümleri, canlı yayın dersleri, hafıza şifreleri ve renkli harita analizleriyle coğrafyayı full çekin.
+          </p>
+
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+            <a href="#live-stream" class="px-6 py-3.5 rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-sm shadow-xl shadow-red-600/30 transition flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-white animate-ping"></span> Canlı Yayını İzle
+            </a>
+            <a href="#quiz" class="px-6 py-3.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700 font-bold text-sm text-slate-800 dark:text-white shadow-sm transition flex items-center gap-2">
+              <i data-lucide="check-circle" class="w-4 h-4 text-emerald-500"></i> Kendini Dene (Mini Sınav)
+            </a>
+          </div>
+
+          <!-- Quick Stats -->
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-200/80 dark:border-slate-800/80 max-w-lg mx-auto lg:mx-0">
+            <div>
+              <div class="text-2xl font-black text-slate-900 dark:text-white">15.000+</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 font-medium">Atanan & Derece Yapan Öğrenci</div>
+            </div>
+            <div>
+              <div class="text-2xl font-black text-indigo-600 dark:text-indigo-400">250+</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 font-medium">ÖSYM Soru Çözüm Videosu</div>
+            </div>
+            <div>
+              <div class="text-2xl font-black text-amber-500">18 / 18</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 font-medium">Hedeflenen Net Başarısı</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- HERO CARD PREVIEW -->
+        <div class="lg:col-span-5 relative">
+          <div class="p-6 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl relative">
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex items-center gap-2">
+                <span class="w-3 h-3 rounded-full bg-red-500 animate-pulse"></span>
+                <span class="text-xs font-bold text-red-600 dark:text-red-400 uppercase tracking-wider">Aktif Canlı Yayın</span>
+              </div>
+              <span class="text-xs font-mono bg-slate-100 dark:bg-slate-800 px-2.5 py-1 rounded-md text-slate-600 dark:text-slate-300">
+                🔴 Canlı
+              </span>
+            </div>
+
+            <div class="aspect-video bg-slate-950 rounded-2xl overflow-hidden relative shadow-inner mb-4">
+              <img src="https://img.youtube.com/vi/gT8wN1h46c8/hqdefault.jpg" alt="Canlı Yayın Önizleme" class="w-full h-full object-cover opacity-80" />
+              <div class="absolute inset-0 flex items-center justify-center">
+                <a href="#live-stream" class="w-14 h-14 rounded-full bg-red-600 text-white flex items-center justify-center shadow-2xl hover:scale-110 transition">
+                  <i data-lucide="play" class="w-6 h-6 fill-white ml-1"></i>
+                </a>
+              </div>
+            </div>
+
+            <h3 class="font-bold text-base text-slate-900 dark:text-white">2026 KPSS Coğrafya: Haritalarla Soru Çözüm Kampı</h3>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Osman Savaş ile canlı yayında interaktif soru çözümü ve ÖSYM soru analizleri.</p>
+            
+            <div class="mt-4 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs">
+              <span class="text-indigo-600 dark:text-indigo-400 font-semibold flex items-center gap-1.5">
+                <i data-lucide="message-square" class="w-4 h-4"></i> Yayında Anlık Soru Sor
+              </span>
+              <a href="#live-stream" class="text-xs font-bold text-slate-900 dark:text-white underline">Stüdyoya Git →</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- LIVE STREAM ARENA -->
+  <section id="live-stream" class="py-16 bg-slate-100/70 dark:bg-slate-900/50 border-y border-slate-200/80 dark:border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+        <div>
+          <div class="inline-flex items-center gap-2 text-xs font-bold text-red-600 dark:text-red-400 uppercase tracking-widest mb-1">
+            <span class="w-2 h-2 rounded-full bg-red-500 animate-ping"></span> Canlı Yayın Stüdyosu
+          </div>
+          <h2 class="text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+            Osman Hoca ile Canlı Derstesiniz
+          </h2>
+          <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">
+            Yayını izlerken aklınıza takılan soruları yazın; Osman Hoca canlı yayında anında cevaplasın!
+          </p>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <div class="px-4 py-2 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-sm flex items-center gap-2">
+            <i data-lucide="users" class="w-4 h-4 text-indigo-500"></i>
+            <span id="live-viewers-count" class="text-xs font-bold text-slate-800 dark:text-slate-200">340+ Öğrenci Yayında</span>
+          </div>
+          <div class="px-4 py-2 rounded-xl bg-red-50 dark:bg-red-950/40 border border-red-200 dark:border-red-800/50 flex items-center gap-2 text-red-600 dark:text-red-400 text-xs font-bold font-mono">
+            <i data-lucide="radio" class="w-4 h-4 animate-pulse"></i>
+            <span id="stream-countdown">CANLI YAYINDA</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- MAIN STREAM & Q&A GRID -->
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- Video Stream Player (8 cols) -->
+        <div class="lg:col-span-8 space-y-4">
+          <div id="live-stream-player" class="aspect-video w-full bg-slate-900 rounded-2xl overflow-hidden shadow-2xl border border-slate-800">
+            <!-- Iframe injected via JS -->
+          </div>
+
+          <div class="p-5 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700/80 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span id="live-stream-topic" class="text-xs font-bold text-indigo-600 dark:text-indigo-400 uppercase tracking-wider">
+                Madenler & Enerji Kaynakları
+              </span>
+              <h3 id="live-stream-title" class="text-lg font-bold text-slate-900 dark:text-white mt-1">
+                2026 KPSS Coğrafya Soru Çözüm Kampı
+              </h3>
+            </div>
+
+            <div class="flex items-center gap-2">
+              <a href="https://www.youtube.com/watch?v=gT8wN1h46c8" target="_blank" class="px-4 py-2 rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-xs shadow-sm transition flex items-center gap-1.5">
+                <i data-lucide="youtube" class="w-4 h-4"></i> YouTube'da Aç
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Q&A Box (4 cols) -->
+        <div class="lg:col-span-4 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700/80 p-5 shadow-lg flex flex-col h-[560px]">
+          
+          <div class="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-700">
+            <h3 class="font-bold text-sm text-slate-900 dark:text-white flex items-center gap-2">
+              <i data-lucide="message-circle" class="w-4 h-4 text-indigo-500"></i> Canlı Soru Hattı
+            </h3>
+            <span class="text-[11px] text-slate-500 dark:text-slate-400">Anlık İletilir</span>
+          </div>
+
+          <!-- Messages list -->
+          <div id="live-chat-messages" class="flex-1 overflow-y-auto py-4 space-y-3 pr-1">
+            <!-- Messages injected via JS -->
+          </div>
+
+          <!-- Ask Question Form -->
+          <form id="ask-question-form" class="pt-3 border-t border-slate-100 dark:border-slate-700 space-y-2">
+            <div>
+              <input
+                id="student-name-input"
+                type="text"
+                placeholder="Adınız ve Sınavınız (Örn: Seda - KPSS)"
+                required
+                class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs text-slate-900 dark:text-white focus:outline-none focus:border-indigo-500 transition"
+              />
+            </div>
+            <div class="flex gap-2">
+              <input
+                id="student-question-input"
+                type="text"
+                placeholder="Osman Hoca'ya sorunuzu yazın..."
+                required
+                class="flex-1 px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs text-slate-900 dark:text-white focus:outline-none focus:border-indigo-500 transition"
+              />
+              <button
+                type="submit"
+                class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-md transition shrink-0">
+                Gönder
+              </button>
+            </div>
+          </form>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- QUESTION SOLUTION VIDEO VAULT -->
+  <section id="videos" class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-indigo-600 dark:text-indigo-400">Arşiv ve Kütüphane</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white mt-1">
+          Nokta Atışı Soru Çözüm Arşivi
+        </h2>
+        <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">
+          ÖSYM'nin soru kalıplarına göre konu konu ayrılmış soru çözüm videoları ve indirilebilir PDF soru föyleri.
+        </p>
+      </div>
+
+      <!-- SEARCH & EXAM TABS -->
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4 mb-6">
+        
+        <!-- Exam Category Tabs -->
+        <div class="flex items-center gap-1.5 p-1 bg-slate-100 dark:bg-slate-800/80 rounded-2xl border border-slate-200/80 dark:border-slate-700/80 overflow-x-auto w-full md:w-auto">
+          <button data-exam="all" class="exam-tab-btn px-4 py-2 rounded-xl text-xs font-bold transition bg-indigo-600 text-white">Tümü</button>
+          <button data-exam="kpss-lisans" class="exam-tab-btn px-4 py-2 rounded-xl text-xs font-bold transition text-slate-600 dark:text-slate-400 hover:text-slate-900">KPSS Lisans</button>
+          <button data-exam="kpss-onlisans" class="exam-tab-btn px-4 py-2 rounded-xl text-xs font-bold transition text-slate-600 dark:text-slate-400 hover:text-slate-900">KPSS Ön Lisans</button>
+          <button data-exam="yks-tyt" class="exam-tab-btn px-4 py-2 rounded-xl text-xs font-bold transition text-slate-600 dark:text-slate-400 hover:text-slate-900">YKS - TYT / AYT</button>
+          <button data-exam="oabt" class="exam-tab-btn px-4 py-2 rounded-xl text-xs font-bold transition text-slate-600 dark:text-slate-400 hover:text-slate-900">ÖABT</button>
+        </div>
+
+        <!-- Search input -->
+        <div class="relative w-full md:w-72">
+          <i data-lucide="search" class="w-4 h-4 absolute left-3.5 top-3 text-slate-400"></i>
+          <input
+            id="video-search-input"
+            type="text"
+            placeholder="Konu veya soru ara..."
+            class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:border-indigo-500 shadow-sm transition"
+          />
+        </div>
+
+      </div>
+
+      <!-- TOPIC PILLS -->
+      <div id="topic-filter-pills" class="flex items-center gap-2 overflow-x-auto pb-4 mb-8 scrollbar-none">
+        <!-- Injected via JS -->
+      </div>
+
+      <!-- VIDEO CARDS GRID -->
+      <div id="video-catalog-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+        <!-- Injected via JS -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- INTERACTIVE MINI QUIZ SECTION -->
+  <section id="quiz" class="py-20 bg-slate-100/70 dark:bg-slate-900/60 border-t border-slate-200/80 dark:border-slate-800/80">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-emerald-600 dark:text-emerald-400">İnteraktif Sınav Modülü</span>
+        <h2 class="text-3xl font-extrabold text-slate-900 dark:text-white mt-1">
+          Kendini Sına: ÖSYM Tarzı Soru Çözümü
+        </h2>
+        <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">
+          Osman Hoca'nın özel sorularını çözün, anında doğru cevabı ve şifreli açıklamasını görün.
+        </p>
+      </div>
+
+      <!-- SCOREBOARD -->
+      <div id="quiz-scoreboard" class="mb-6">
+        <!-- Injected via JS -->
+      </div>
+
+      <!-- QUESTION CARD -->
+      <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-xl">
+        <div id="quiz-counter" class="text-xs font-mono font-bold text-slate-400 mb-2">Soru 1 / 3</div>
+        <div id="quiz-question-card">
+          <!-- Injected via JS -->
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MAPS AND PDF STUDY MATERIALS -->
+  <section id="maps-notes" class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-600 dark:text-amber-400">Görsel Hafıza & Notlar</span>
+        <h2 class="text-3xl font-extrabold text-slate-900 dark:text-white mt-1">
+          Haritalarla Coğrafya & PDF Ders Notları
+        </h2>
+        <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">
+          Osman Hoca'nın özet şifre föyleri ve sınav öncesi renkli tematik harita arşivini hemen indirin.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- PDF LIST (6 cols) -->
+        <div class="lg:col-span-6 space-y-3">
+          <h3 class="font-bold text-base text-slate-900 dark:text-white mb-4 flex items-center gap-2">
+            <i data-lucide="folder-down" class="w-5 h-5 text-indigo-500"></i> İndirilebilir Sınav Föyleri
+          </h3>
+          <div id="pdf-notes-list" class="space-y-3">
+            <!-- Injected via JS -->
+          </div>
+        </div>
+
+        <!-- VISUAL MAP HIGHLIGHTS (6 cols) -->
+        <div class="lg:col-span-6 space-y-4">
+          <h3 class="font-bold text-base text-slate-900 dark:text-white mb-4 flex items-center gap-2">
+            <i data-lucide="map" class="w-5 h-5 text-amber-500"></i> Tematik Coğrafya Haritaları
+          </h3>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            
+            <div class="p-4 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-sm hover:border-indigo-500 transition group cursor-pointer" onclick="alert('Türkiye Maden ve Enerji Haritası açılıyor...');">
+              <div class="aspect-video bg-gradient-to-tr from-amber-500/20 to-orange-500/20 rounded-xl flex items-center justify-center text-amber-600 dark:text-amber-400 mb-3 group-hover:scale-105 transition">
+                <i data-lucide="pickaxe" class="w-8 h-8"></i>
+              </div>
+              <h4 class="font-bold text-sm text-slate-900 dark:text-white">Maden ve Enerji Haritası</h4>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Bor, demir, boksit ve jeotermal santrallerin coğrafi dağılımı.</p>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-sm hover:border-indigo-500 transition group cursor-pointer" onclick="alert('Türkiye Fay Hatları Haritası açılıyor...');">
+              <div class="aspect-video bg-gradient-to-tr from-rose-500/20 to-red-500/20 rounded-xl flex items-center justify-center text-rose-600 dark:text-rose-400 mb-3 group-hover:scale-105 transition">
+                <i data-lucide="activity" class="w-8 h-8"></i>
+              </div>
+              <h4 class="font-bold text-sm text-slate-900 dark:text-white">Fay Hatları & Deprem Kuşakları</h4>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">KAF, DAF ve BAF tektonik hatları ve masif araziler.</p>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-sm hover:border-indigo-500 transition group cursor-pointer" onclick="alert('Türkiye Tarım Ürünleri Haritası açılıyor...');">
+              <div class="aspect-video bg-gradient-to-tr from-emerald-500/20 to-teal-500/20 rounded-xl flex items-center justify-center text-emerald-600 dark:text-emerald-400 mb-3 group-hover:scale-105 transition">
+                <i data-lucide="wheat" class="w-8 h-8"></i>
+              </div>
+              <h4 class="font-bold text-sm text-slate-900 dark:text-white">Tarım ve Hayvancılık Dağılımı</h4>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Bölge bölge 1. sıradaki tarım ürünleri ve mera hayvancılığı.</p>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-sm hover:border-indigo-500 transition group cursor-pointer" onclick="alert('Bölgesel Kalkınma Projeleri Haritası açılıyor...');">
+              <div class="aspect-video bg-gradient-to-tr from-indigo-500/20 to-blue-500/20 rounded-xl flex items-center justify-center text-indigo-600 dark:text-indigo-400 mb-3 group-hover:scale-105 transition">
+                <i data-lucide="map-pin" class="w-8 h-8"></i>
+              </div>
+              <h4 class="font-bold text-sm text-slate-900 dark:text-white">Bölgesel Projeler (GAP, KOP)</h4>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Sulama, sanayi ve ulaşım kalkınma projelerinin sınırları.</p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT OSMAN SAVAŞ -->
+  <section id="about" class="py-20 bg-slate-100/70 dark:bg-slate-900/60 border-t border-slate-200/80 dark:border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        
+        <div class="lg:col-span-5 relative text-center">
+          <div class="w-64 h-64 sm:w-72 sm:h-72 mx-auto rounded-3xl bg-gradient-to-tr from-indigo-600 to-purple-600 p-1.5 shadow-2xl">
+            <div class="w-full h-full rounded-[22px] bg-slate-900 flex flex-col items-center justify-center p-6 text-white text-center">
+              <div class="w-20 h-20 rounded-full bg-indigo-500/30 flex items-center justify-center text-indigo-300 mb-4 border border-indigo-400/40">
+                <i data-lucide="user-check" class="w-10 h-10"></i>
+              </div>
+              <h3 class="text-xl font-bold">Osman Savaş</h3>
+              <p class="text-xs text-indigo-300 font-medium mt-1">Coğrafya Eğitim Uzmanı & Yazar</p>
+              <span class="text-[11px] text-slate-400 mt-3">Kayseri • Kırşehir • Türkiye Geneli Seminerler</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 space-y-5">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 dark:bg-indigo-950/60 border border-indigo-200 dark:border-indigo-800 text-xs font-bold text-indigo-600 dark:text-indigo-400">
+            Eğitimci Hakkında
+          </div>
+
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+            Osman Savaş ile Coğrafyayı Ezberlemeyin, Şifreleyin!
+          </h2>
+
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Yıllardır KPSS Lisans, Ön Lisans, Ortaöğretim ve YKS adaylarına coğrafya dersini sevdiren, geliştirdiği akılda kalıcı kodlama ve hafıza teknikleriyle bilinen Osman Savaş; Kayseri ve Kırşehir başta olmak üzere Türkiye'nin dört bir yanındaki seminerleriyle binlerce öğrencinin sınavda tam net yapmasına rehberlik etmiştir.
+          </p>
+
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            <strong>Osman Savaş Akademi (OSA Akademi)</strong> çatısı altında artık tüm ders anlatımları, canlı soru çözüm kampları ve güncel soru föyleri dijital platformda sizlerle buluşuyor.
+          </p>
+
+          <div class="pt-4 flex flex-wrap items-center gap-4">
+            <a href="https://www.youtube.com/@osmansavas" target="_blank" class="px-4 py-2.5 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-bold shadow-md transition flex items-center gap-2">
+              <i data-lucide="youtube" class="w-4 h-4"></i> YouTube Kanalı (OSA Akademi)
+            </a>
+            <a href="https://instagram.com/osmansavasakademi" target="_blank" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-purple-600 to-pink-600 hover:opacity-90 text-white text-xs font-bold shadow-md transition flex items-center gap-2">
+              <i data-lucide="instagram" class="w-4 h-4"></i> Instagram: @osmansavasakademi
+            </a>
+            <a href="mailto:umutocgdr@gmail.com" class="px-4 py-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-50 text-slate-700 dark:text-slate-300 text-xs font-bold transition flex items-center gap-2">
+              <i data-lucide="mail" class="w-4 h-4"></i> İletişim & Kurs Bilgisi
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- VIDEO MODAL (POPUP PLAYER) -->
+  <div id="video-modal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden items-center justify-center p-4 sm:p-6">
+    <div class="bg-slate-900 border border-slate-800 rounded-3xl overflow-hidden max-w-4xl w-full shadow-2xl flex flex-col">
+      <div class="p-4 bg-slate-950 border-b border-slate-800 flex items-center justify-between">
+        <div>
+          <h4 id="modal-video-title" class="text-sm font-bold text-white line-clamp-1">Video Çözümü</h4>
+          <span id="modal-video-topic" class="text-xs text-indigo-400">Madenler & Enerji</span>
+        </div>
+        <button id="close-video-modal-btn" class="w-8 h-8 rounded-full bg-slate-800 hover:bg-slate-700 text-slate-400 hover:text-white flex items-center justify-center transition">
+          ✕
+        </button>
+      </div>
+
+      <div id="modal-video-frame-container" class="aspect-video w-full bg-black">
+        <!-- Iframe injected via JS -->
+      </div>
+
+      <div class="p-5 bg-slate-900 border-t border-slate-800">
+        <p id="modal-video-desc" class="text-xs text-slate-300 leading-relaxed font-sans"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TEACHER ADMIN MODAL (OSMAN HOCA MODU) -->
+  <div id="teacher-admin-modal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden items-center justify-center p-4 sm:p-6">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl max-w-2xl w-full p-6 shadow-2xl max-h-[90vh] overflow-y-auto">
+      
+      <div class="flex items-center justify-between pb-4 border-b border-slate-200 dark:border-slate-800 mb-6">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center">
+            <i data-lucide="shield-check" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h3 class="text-base font-bold text-slate-900 dark:text-white">Osman Hoca Yönetim Paneli</h3>
+            <p class="text-xs text-slate-500">Canlı yayın ve soru çözümü içeriklerini yönetin</p>
+          </div>
+        </div>
+        <button id="close-admin-modal-btn" class="text-slate-400 hover:text-slate-700 dark:hover:text-white text-lg font-bold">✕</button>
+      </div>
+
+      <!-- 1. CANLI YAYIN GÜNCELLE -->
+      <div class="mb-8 p-5 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border border-slate-200 dark:border-slate-700">
+        <h4 class="font-bold text-sm text-slate-900 dark:text-white mb-3 flex items-center gap-2">
+          <i data-lucide="radio" class="w-4 h-4 text-red-500"></i> Aktif Canlı Yayını Ayarla
+        </h4>
+        <form id="admin-stream-form" class="space-y-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">Yayın Başlığı</label>
+            <input id="admin-stream-title" type="text" class="w-full px-3 py-2 rounded-xl text-xs bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700" value="2026 KPSS Coğrafya: Haritalarla Canlı Soru Kampı" required />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">YouTube Canlı Yayın Linki / Video ID</label>
+            <input id="admin-stream-url" type="text" class="w-full px-3 py-2 rounded-xl text-xs bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700" value="https://www.youtube.com/watch?v=gT8wN1h46c8" required />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">Konu Başlığı</label>
+            <input id="admin-stream-topic" type="text" class="w-full px-3 py-2 rounded-xl text-xs bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700" value="Madenler & Yer Şekilleri Soru Tahlili" required />
+          </div>
+          <button type="submit" class="w-full py-2.5 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-bold shadow-md transition">
+            Canlı Yayını Sitede Başlat
+          </button>
+        </form>
+      </div>
+
+      <!-- 2. YENİ SORU ÇÖZÜM VİDEOSU EKLE -->
+      <div class="mb-8 p-5 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border border-slate-200 dark:border-slate-700">
+        <h4 class="font-bold text-sm text-slate-900 dark:text-white mb-3 flex items-center gap-2">
+          <i data-lucide="video" class="w-4 h-4 text-indigo-500"></i> Arşive Yeni Soru Çözümü Ekle
+        </h4>
+        <form id="admin-video-form" class="space-y-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">Video Başlığı</label>
+            <input id="admin-video-title" type="text" placeholder="Örn: Türkiye İklimi Çıkmış Soru Analizleri" class="w-full px-3 py-2 rounded-xl text-xs bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700" required />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">YouTube Video Linki</label>
+            <input id="admin-video-url" type="text" placeholder="https://www.youtube.com/watch?v=..." class="w-full px-3 py-2 rounded-xl text-xs bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700" required />
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">Konu</label>
+              <select id="admin-video-topic" class="w-full px-3 py-2 rounded-xl text-xs bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700">
+                <option value="madenler">Madenler & Enerji</option>
+                <option value="yer-sekilleri">Yer Şekilleri</option>
+                <option value="iklim">İklim & Bitki</option>
+                <option value="nufus">Nüfus & Yerleşme</option>
+                <option value="tarim">Tarım & Hayvancılık</option>
+                <option value="bolgesel-projeler">Bölgesel Projeler</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">Sınav Kategorisi</label>
+              <select id="admin-video-exam" class="w-full px-3 py-2 rounded-xl text-xs bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700">
+                <option value="kpss-lisans">KPSS Lisans</option>
+                <option value="kpss-onlisans">KPSS Ön Lisans</option>
+                <option value="yks-tyt">YKS - TYT / AYT</option>
+                <option value="oabt">ÖABT Coğrafya</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">Çözülen Soru Sayısı</label>
+            <input id="admin-video-count" type="number" value="15" min="1" max="100" class="w-full px-3 py-2 rounded-xl text-xs bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700" />
+          </div>
+          <button type="submit" class="w-full py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-md transition">
+            Videoyu Kütüphaneye Ekle
+          </button>
+        </form>
+      </div>
+
+      <!-- 3. ÖĞRENCİ SORULARI -->
+      <div>
+        <h4 class="font-bold text-sm text-slate-900 dark:text-white mb-3 flex items-center gap-2">
+          <i data-lucide="help-circle" class="w-4 h-4 text-amber-500"></i> Canlı Yayında Gelen Öğrenci Soruları
+        </h4>
+        <div id="admin-questions-list" class="space-y-2">
+          <!-- Injected via JS -->
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="mt-auto bg-white dark:bg-slate-950 border-t border-slate-200/80 dark:border-slate-800/80 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-slate-100 dark:border-slate-800">
+        
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-indigo-600 text-white flex items-center justify-center shadow">
+            <i data-lucide="compass" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <div class="font-extrabold text-base text-slate-900 dark:text-white">OSMAN SAVAŞ AKADEMİ</div>
+            <p class="text-xs text-slate-500">KPSS & YKS Coğrafya Online Eğitim ve Canlı Yayın Portalı</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-6 text-xs font-semibold text-slate-600 dark:text-slate-400">
+          <a href="legal/kvkk.html" class="hover:text-indigo-600">KVKK Aydınlatma</a>
+          <a href="legal/gizlilik.html" class="hover:text-indigo-600">Gizlilik & Çerez Politikası</a>
+          <a href="legal/kullanim-kosullari.html" class="hover:text-indigo-600">Kullanım Koşulları & Yasal Künye</a>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 dark:text-slate-400 gap-4">
+        <div>
+          © 2026 Osman Savaş Akademi. Tüm hakları saklıdır.
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="px-3 py-1 rounded-lg bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 font-medium border border-indigo-200 dark:border-indigo-800/50">
+            Created by 11hopem (11 Hopem Software Ltd. Şti.)
+          </span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>
