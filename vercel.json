@@ -1,5 +1,6 @@
 {
-  "name": "osman-savas-akademi",
+  "outputDirectory": "public",
+  "cleanUrls": true,
   "headers": [
     {
       "source": "/(.*)",
