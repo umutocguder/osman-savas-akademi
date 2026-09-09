@@ -20,3 +20,12 @@
   - `src/` & `tests/`
   - `index.html` & `assets/`
 - **Mevcut Durum**: Proje hazırlandı, testleri geçti ve GitHub Private reposuna pushlandı.
+
+### [2026-09-09 10:56] Vercel Production Dağıtımı Tamamlandı
+- **Görev ve Amaç**: Platformun canlı ortama aktarılması ve Vercel üzerinde üretime alınması.
+- **İşlem Detayları**:
+  1. `npm run build` ile üretim varlıkları derlendi.
+  2. Vercel CLI prodüksiyon dağıtımı gerçekleştirildi (`https://osman-savas-akademi.vercel.app`).
+  3. Güvenlik başlıkları (X-Content-Type-Options, X-Frame-Options, X-XSS-Protection, HSTS) ve HTTP/2 200 doğrulaması yapıldı.
+- **Canlı Adres**: https://osman-savas-akademi.vercel.app
+
