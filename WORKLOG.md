@@ -29,3 +29,11 @@
   3. Güvenlik başlıkları (X-Content-Type-Options, X-Frame-Options, X-XSS-Protection, HSTS) ve HTTP/2 200 doğrulaması yapıldı.
 - **Canlı Adres**: https://osman-savas-akademi.vercel.app
 
+
+
+---
+
+## 2026-09-28 08:35 - Zorunlu Marka Kimliği ve Logo Standardı
+- **Görev ve Amaç**: Osman Savaş Akademi platformuna özgün vektör logo (`assets/logo.svg`, `assets/icons/logo.svg`, `public/assets/icons/logo.svg`, `public/favicon.svg`) eklenmesi ve marka kimliği standardının sağlanması.
+- **Doğrulama**: 11 adet test çalıştırıldı (All Passed).
+- **Etkilenen Dosyalar**: Logo varlıkları, `WORKLOG.md`.
