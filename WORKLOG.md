@@ -1,5 +1,32 @@
 # Osman Savaş Akademi Worklog & AI Context Handoff
 
+### [2026-10-03 00:42] Zorunlu Otonom Backend ve Veri Yedekleme Standardı Uygulaması
+- **Görev ve Amaç**:
+  - Global kural standardı (Madde 17) uyarınca coğrafya eğitim konuları, video katalogları ve soru bankası verilerinin otonom yedekleme altyapısının kurulması.
+  - Sistemin kullanıcı müdahalesi olmadan derleme öncesi (`prebuild`), test öncesi (`pretest`) ve betik tetikleyicisiyle otomatik snapshot oluşturması.
+- **Teknik Kararlar ve Mimari Değişiklikler**:
+  1. **Yedekleme Servisi (`src/backupService.js`)**:
+     - `createAkademiBackup()`, `verifyAkademiBackupIntegrity()`, `restoreAkademiFromBackup()` fonksiyonları eklendi.
+     - SHA-256 bütünlük kontrolü ve `akademi_checksums.json` denetim kaydı oluşturuldu (maks. 30 kayıt döngüsü).
+     - Zaman damgalı anlık görüntüler (`akademi_backup_*.json`) ve `akademi_latest_backup.json` üretimi sağlandı.
+  2. **Otomasyon Betiği ve Kanca (`scripts/backupAkademiData.js`)**:
+     - `npm run backup`, `prebuild` ve `pretest` hook'ları ile otomatik veri yedekleme sağlandı.
+  3. **Git ve Dizin Hijyeni (`.gitignore`)**:
+     - Zaman damgalı yedekler `.gitignore`'a eklendi; en güncel yedek ve denetim logu repoda güvenceye alındı.
+  4. **Otomatik Testler (`tests/backup.test.js`)**:
+     - Snapshot üretimi, SHA-256 doğrulama, bütünlük kontrolü ve yedekten geri yükleme testleri yazıldı.
+- **Etkilenen Dosyalar**:
+  - [src/backupService.js](file:///Users/umut/mycodespaces/osman-savas-akademi/src/backupService.js)
+  - [scripts/backupAkademiData.js](file:///Users/umut/mycodespaces/osman-savas-akademi/scripts/backupAkademiData.js)
+  - [tests/backup.test.js](file:///Users/umut/mycodespaces/osman-savas-akademi/tests/backup.test.js)
+  - [package.json](file:///Users/umut/mycodespaces/osman-savas-akademi/package.json)
+  - [.gitignore](file:///Users/umut/mycodespaces/osman-savas-akademi/.gitignore)
+- **Mevcut Durum ve Doğrulama**:
+  - `npm test`: 14/14 birim testi %100 BAŞARILI.
+  - Yedekleme bütünlüğü ve SHA-256 hash doğrulaması teyit edildi.
+
+---
+
 ### [2026-09-07 08:08] Proje Başlatıldı ve Mimari Temel Kuruldu
 - **Görev ve Amaç**: Osman Savaş Akademi (OSA Akademi) platformunun yeniden canlandırılması amacıyla canlı yayın, YouTube soru çözümleri ve deneme sınavı yeteneklerine sahip modern web platformunun sıfırdan kurulması.
 - **Teknik Kararlar ve Mimarî**:

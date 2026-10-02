@@ -9,6 +9,9 @@
   "scripts": {
     "dev": "npx -y serve -l 3000 .",
     "start": "npx -y serve -l 3000 public",
+    "backup": "node scripts/backupAkademiData.js",
+    "prebuild": "node scripts/backupAkademiData.js",
+    "pretest": "node scripts/backupAkademiData.js",
     "build": "mkdir -p public && cp -r index.html assets legal src public/",
     "test": "node --test 'tests/**/*.test.js'"
   },
