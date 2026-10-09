@@ -1,5 +1,25 @@
 [
   {
+    "timestamp": "2026-10-09T08:43:11.165Z",
+    "platform": "Osman Savaş Akademi",
+    "topicsCount": 8,
+    "videosCount": 4,
+    "sha256": "45b75c3a00b82629510d793381b83d23bba47e825fd697cdbd17ed4bff556938",
+    "fileSize": 7149,
+    "backupFile": "akademi_backup_2026-10-09T08-43-11-165Z.json",
+    "latestBackupFile": "akademi_latest_backup.json"
+  },
+  {
+    "timestamp": "2026-10-09T08:43:11.002Z",
+    "platform": "Osman Savaş Akademi",
+    "topicsCount": 8,
+    "videosCount": 4,
+    "sha256": "2582cf92f6cdd95564b15c615ed1aab4eefb6fa3bb1f566936b65bb4e5a90120",
+    "fileSize": 7149,
+    "backupFile": "akademi_backup_2026-10-09T08-43-11-002Z.json",
+    "latestBackupFile": "akademi_latest_backup.json"
+  },
+  {
     "timestamp": "2026-10-02T21:42:27.642Z",
     "platform": "Osman Savaş Akademi",
     "topicsCount": 8,
