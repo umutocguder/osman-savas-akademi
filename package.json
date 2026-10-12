@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "type": "module",
   "description": "Osman Savaş Akademi (OSA Akademi) — Canlı Yayın & Soru Çözüm Platformu",
-  "author": "11hopem (11 Hopem Software Ltd. Şti.) <umutocgdr@gmail.com>",
+  "author": "11Hopem <umutocgdr@gmail.com>",
   "license": "Proprietary",
   "private": true,
   "scripts": {
