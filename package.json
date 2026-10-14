@@ -2,7 +2,7 @@
   "name": "osman-savas-akademi",
   "version": "1.0.0",
   "type": "module",
-  "description": "Osman Sava\u015f Akademi (OSA Akademi) \u2014 Canl\u0131 Yay\u0131n & Soru \u00c7\u00f6z\u00fcm Platformu",
+  "description": "Osman Savaş Akademi (OSA Akademi) — Canlı Yayın & Soru Çözüm Platformu",
   "author": "11Hopem <umutocgdr@gmail.com>",
   "license": "Proprietary",
   "private": true,
@@ -13,7 +13,7 @@
     "prebuild": "node scripts/backupAkademiData.js",
     "pretest": "node scripts/backupAkademiData.js",
     "build": "mkdir -p public && cp -r index.html assets legal src public/",
-    "test": "node --test node --test tests/*.test.js"
+    "test": "node --test tests/*.test.js"
   },
   "keywords": [
     "osman-savas",
