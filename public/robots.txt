@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://osman-savas-akademi.vercel.app/sitemap.xml
+Sitemap: https://osman-savas.11hopem.com/sitemap.xml
