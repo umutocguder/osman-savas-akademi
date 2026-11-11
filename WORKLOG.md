@@ -72,3 +72,17 @@
 - **Görev ve Amaç**: Chrome sekmesinde özgün Osman Savaş Akademi logosunun görünmesi için `public/favicon.ico`, `public/og-image.png`, `public/robots.txt` ve `public/sitemap.xml` dosyaları oluşturuldu; `public/index.html` içerisine metadata icons, Open Graph, Twitter ve Schema.org EducationalOrganization JSON-LD entegre edildi.
 - **Doğrulama**: 11 adet test çalıştırıldı (All Passed).
 - **Etkilenen Dosyalar**: Favicon ve SEO dosyaları, `WORKLOG.md`.
+
+---
+
+## 2026-11-12 02:15 - osman.temavipegitim.com Alan Adı ve Vercel Dağıtımı
+- **Görev ve Amaç**: Platformun `osman.temavipegitim.com` alan adına bağlanması, Vercel prodüksiyon dağıtımının tamamlanması ve SEO/Canonical meta verilerinin güncellenmesi.
+- **İşlem Detayları**:
+  1. `osman-savas-akademi` projesi Vercel üzerinde `umutocgdrs-projects` takımına bağlandı.
+  2. `osman.temavipegitim.com` alan adı projeye eklendi ve production alias olarak tanımlandı.
+  3. `index.html`, `sitemap.xml`, `robots.txt` ve `AGENTS.md` içerisindeki canonical/OpenGraph linkleri `https://osman.temavipegitim.com` olarak güncellendi.
+  4. Google site verification meta etiketi korundu ve senkronize edildi.
+  5. 17/17 test başarıyla geçti.
+- **Hedef Canlı Adres**: https://osman.temavipegitim.com
+- **Vercel Deployment URL**: https://osman-savas-akademi-kywptpma3-umutocgdrs-projects.vercel.app
+
