@@ -1,5 +1,35 @@
 [
   {
+    "timestamp": "2026-11-11T23:13:27.030Z",
+    "platform": "Osman Savaş Akademi",
+    "topicsCount": 8,
+    "videosCount": 4,
+    "sha256": "1aecf61e603f58254573e3b015a8b5c96a8650cb09d2f99d679fb7f6aad666a4",
+    "fileSize": 7149,
+    "backupFile": "akademi_backup_2026-11-11T23-13-27-029Z.json",
+    "latestBackupFile": "akademi_latest_backup.json"
+  },
+  {
+    "timestamp": "2026-11-11T23:13:26.799Z",
+    "platform": "Osman Savaş Akademi",
+    "topicsCount": 8,
+    "videosCount": 4,
+    "sha256": "42efa905d10484c253e9f1afb67430e7208053f803c06a4849816b22745dd785",
+    "fileSize": 7149,
+    "backupFile": "akademi_backup_2026-11-11T23-13-26-799Z.json",
+    "latestBackupFile": "akademi_latest_backup.json"
+  },
+  {
+    "timestamp": "2026-11-11T23:13:22.882Z",
+    "platform": "Osman Savaş Akademi",
+    "topicsCount": 8,
+    "videosCount": 4,
+    "sha256": "91f10fc962d8d5322b7b98adbe91e20fc29cfd987a563acbda443ad26382967e",
+    "fileSize": 7149,
+    "backupFile": "akademi_backup_2026-11-11T23-13-22-882Z.json",
+    "latestBackupFile": "akademi_latest_backup.json"
+  },
+  {
     "timestamp": "2026-10-19T01:50:30.851Z",
     "platform": "Osman Savaş Akademi",
     "topicsCount": 8,

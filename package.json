@@ -12,7 +12,7 @@
     "backup": "node scripts/backupAkademiData.js",
     "prebuild": "node scripts/backupAkademiData.js",
     "pretest": "node scripts/backupAkademiData.js",
-    "build": "mkdir -p public && cp -r index.html assets legal src public/",
+    "build": "mkdir -p public && cp -r index.html assets legal src sitemap.xml robots.txt _headers public/",
     "test": "node --test tests/*.test.js"
   },
   "keywords": [

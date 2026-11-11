@@ -23,7 +23,7 @@ The platform empowers students preparing for KPSS, YKS, and ÖABT (especially in
 3. **Automated Testing (Madde 8)**:
    - Zero untested code. Automated unit/integration tests must be maintained in `tests/` and pass 100% before commits.
 4. **Vercel & Git CI/CD (Madde 10)**:
-   - Clean domain name: e.g. `osman-savas.11hopem.com`.
+   - Clean domain name: e.g. `osman.temavipegitim.com`.
    - Connected to GitHub for automated deployment on push.
 5. **Pre-Release Security & Legal Audit (Madde 11)**:
    - Pre-deployment security and legal checklist (KVKK, privacy, terms, secrets check) must pass before live deployment.

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://osman-savas.11hopem.com/sitemap.xml
+Sitemap: https://osman.temavipegitim.com/sitemap.xml
