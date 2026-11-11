@@ -4,8 +4,7 @@ dist/
 .env.local
 .DS_Store
 *.log
-.vercel/
-.vercel
+.firebase/
 
 # Backups
 data/backups/*_backup_*.json

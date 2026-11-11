@@ -75,14 +75,18 @@
 
 ---
 
-## 2026-11-12 02:15 - osman.temavipegitim.com Alan Adı ve Vercel Dağıtımı
-- **Görev ve Amaç**: Platformun `osman.temavipegitim.com` alan adına bağlanması, Vercel prodüksiyon dağıtımının tamamlanması ve SEO/Canonical meta verilerinin güncellenmesi.
+## 2026-11-12 02:20 - Vercel Tamamen Kaldırıldı, Google Cloud Firebase Hosting'e Geçildi
+- **Görev ve Amaç**: Vercel altyapısının tamamen kaldırılması, projenin Google Cloud Firebase Hosting (`hopem-software-cloud` projesi / `osman-savas-akademi` sitesi) üzerine taşınması ve `osman.temavipegitim.com` alan adının Firebase'e bağlanması.
 - **İşlem Detayları**:
-  1. `osman-savas-akademi` projesi Vercel üzerinde `umutocgdrs-projects` takımına bağlandı.
-  2. `osman.temavipegitim.com` alan adı projeye eklendi ve production alias olarak tanımlandı.
-  3. `index.html`, `sitemap.xml`, `robots.txt` ve `AGENTS.md` içerisindeki canonical/OpenGraph linkleri `https://osman.temavipegitim.com` olarak güncellendi.
-  4. Google site verification meta etiketi korundu ve senkronize edildi.
-  5. 17/17 test başarıyla geçti.
-- **Hedef Canlı Adres**: https://osman.temavipegitim.com
-- **Vercel Deployment URL**: https://osman-savas-akademi-kywptpma3-umutocgdrs-projects.vercel.app
+  1. Vercel projesi Vercel CLI ve API üzerinden tamamen silindi (`osman-savas-akademi`).
+  2. `vercel.json` ve `.vercel` kalıntıları repodan ve yerel ortamdan tamamen temizlendi.
+  3. `hopem-software-cloud` altında `osman-savas-akademi` Firebase Hosting sitesi oluşturuldu (`https://osman-savas-akademi.web.app`).
+  4. `firebase.json` ve `.firebaserc` yapılandırıldı; `public` dizini SPA yönlendirmeleri ile bağlandı.
+  5. `osman.temavipegitim.com` özel alan adı Firebase Hosting API üzerinden siteye eklendi.
+  6. Üretim derlemesi Firebase Hosting üzerine başarıyla dağıtıldı (`✔ Deploy complete!`).
+  7. 17/17 test hatasız geçti.
+- **Canlı Adresler**:
+  - Hedef Özel Domain: https://osman.temavipegitim.com
+  - Firebase Doğrudan URL: https://osman-savas-akademi.web.app
+
 
